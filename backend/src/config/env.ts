@@ -1,7 +1,21 @@
 import dotenv from 'dotenv';
+import fs from 'fs';
 import path from 'path';
 
 dotenv.config({ path: path.resolve(__dirname, '../../.env') });
+
+// If in production and passed a raw JSON string for credentials, write it to a temp file
+// so the Google Cloud SDK can read it via GOOGLE_APPLICATION_CREDENTIALS
+if (process.env.GOOGLE_CREDENTIALS_JSON) {
+  const tempPath = path.join('/tmp', 'google-credentials.json');
+  try {
+    if (!fs.existsSync('/tmp')) fs.mkdirSync('/tmp');
+    fs.writeFileSync(tempPath, process.env.GOOGLE_CREDENTIALS_JSON);
+    process.env.GOOGLE_APPLICATION_CREDENTIALS = tempPath;
+  } catch (error) {
+    console.warn('Could not write GCP credentials temp file. Falling back to default auth.');
+  }
+}
 
 interface EnvConfig {
   PORT: number;
