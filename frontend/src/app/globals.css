@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* VedaAI Light Theme Palette */
+  --background: #f8f9fa; /* Light Gray Background */
+  --foreground: #111827; /* Dark Gray Text */
+  
+  --surface: #ffffff; /* White Cards */
+  --surface-hover: #f3f4f6; /* Very light gray hover */
+  
+  --primary: #f97316; /* VedaAI Orange (Tailwind orange-500) */
+  --primary-hover: #ea580c; /* orange-600 */
+  
+  --secondary: #e5e7eb; /* Borders/Dividers (gray-200) */
+  --secondary-hover: #d1d5db; /* gray-300 */
+  
+  --accent: #111827; /* Black/Dark Gray for buttons */
+  --accent-hover: #000000; /* Solid Black */
+  
+  --danger: #ef4444; /* Red 500 */
+  --danger-hover: #dc2626; /* Red 600 */
+
+  /* Remove Mesh Gradient */
+  --mesh-gradient: none;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground min-h-screen antialiased selection:bg-primary selection:text-white;
+    background-image: var(--mesh-gradient);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  /* Glassmorphism Utilities (Replaced with Flat UI) */
+  .glass-panel {
+    @apply bg-surface border border-secondary shadow-sm rounded-2xl;
+  }
+  
+  .glass-card {
+    @apply bg-surface border border-secondary hover:border-primary transition-all duration-300 shadow-sm rounded-xl;
+  }
+  
+  /* Scrollbar Customization */
+  ::-webkit-scrollbar {
+    @apply w-2 h-2;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-300 rounded-full hover:bg-zinc-400 transition-colors;
+  }
+}

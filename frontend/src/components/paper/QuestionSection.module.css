@@ -1,0 +1,29 @@
+.section {
+  margin-bottom: 40px;
+}
+
+.header {
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+}
+
+.instruction {
+  font-size: 0.9375rem;
+  color: #4b5563;
+  font-style: italic;
+  margin: 0;
+}
+
+.questions {
+  display: flex;
+  flex-direction: column;
+}

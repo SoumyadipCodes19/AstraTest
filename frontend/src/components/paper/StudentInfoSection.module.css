@@ -1,0 +1,32 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+  padding: 0 16px;
+}
+
+.row {
+  display: flex;
+  gap: 32px;
+  width: 100%;
+}
+
+.field {
+  display: flex;
+  align-items: flex-end;
+  flex: 1;
+  gap: 8px;
+}
+
+.label {
+  font-size: 1rem;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.line {
+  flex: 1;
+  border-bottom: 1px dotted #6b7280;
+  height: 20px;
+}

@@ -1,0 +1,56 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #e5e7eb;
+}
+
+.textarea {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 12px 16px;
+  color: #f3f4f6;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 100px;
+  transition: all 0.2s;
+  outline: none;
+}
+
+.textarea:focus {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.textarea::placeholder {
+  color: #6b7280;
+}
+
+.errorBorder {
+  border-color: #ef4444;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.helpText {
+  color: #9ca3af;
+  font-size: 0.75rem;
+}
+
+.errorText {
+  color: #ef4444;
+  font-size: 0.875rem;
+}

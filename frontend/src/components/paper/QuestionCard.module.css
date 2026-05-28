@@ -1,0 +1,78 @@
+.card {
+  margin-bottom: 24px;
+  page-break-inside: avoid;
+}
+
+.header {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.qNum {
+  font-weight: 600;
+  color: #111827;
+  min-width: 32px;
+  font-size: 1.05rem;
+}
+
+.qContent {
+  flex: 1;
+}
+
+.text {
+  margin: 0 0 12px 0;
+  color: #1f2937;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+  margin-top: 8px;
+}
+
+.option {
+  display: flex;
+  gap: 8px;
+  color: #374151;
+  font-size: 1rem;
+}
+
+.optionLabel {
+  font-weight: 500;
+}
+
+.answerSpace {
+  margin-top: 16px;
+  width: 100%;
+  background-image: linear-gradient(transparent 95%, #e5e7eb 5%);
+  background-size: 100% 30px;
+  background-position: 0 100%;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  min-width: 80px;
+}
+
+.marks {
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.badgeContainer {
+  /* In print view, we hide badges by default */
+}
+
+@media print {
+  .badgeContainer {
+    display: none;
+  }
+}
